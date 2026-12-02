@@ -1,6 +1,6 @@
 # dogonline inventory to csv
 hi devy made this
-~(^_^)~
+\~(^_^)\~
 
 this is a simple tool to gather information about items in your dog online inventory and compile that info.
 specifically, item IDs, names, prices, descriptions, and categories.
