@@ -1,0 +1,315 @@
+id,name,price,description,categories
+wicked_skymetal_hook,Wicked Skymetal Hook,400,"<div class=""modal-combat-stat-line""><span>Required Coordination:</span> 40</div>",['bait']
+flowering_sakura_stick,Flowering Sakura Stick,250,"You can throw this stick to turn an enemy into flower petals forever. Eerie...<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 1</div>",['combat']
+ultimate_frisbee,Ultimate Frisbee,250,"Legend tells of a time when this Ultimate Weapon was involved in a catastrophic tower collapse. Perhaps... it even caused it?<br/><br/>Deflects incoming enemy blows for 5 turns when used.<br/><br/>Thank you for all your feedback.<br/>-Free Dog & Friends.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 35</div>",['combat']
+goldboot,Gold Boot,5000,"Genuine Goldstrich. Only three payments.<br/>Increases the spawn chance of treasure rooms if you have NO weapons equipped.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 6</div>",['combat']
+seal,Dogmatic Seal,750,"This mysterious seal causes enemies who are banished to instead return with a squad of similar friends, flooding the floor!<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 35</div>",['combat']
+trickster_donut,Trickster Donut,666,"The innerworkings of this donut are an enigma.<br/>When used in combat, randomizes the enemy.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 55</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 40</div><div class=""modal-combat-stat-line""><span>Required Nutrition:</span> 150</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 5</div>","['food', 'combat']"
+shadow_buddy,Shadow Buddy,10000,"An ancient dogjutsu technique that splits your dog into two shadow copy dogs.<br/>Halves your Max HP, and makes ranged items hit twice.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 55</div>",['combat']
+the_seein_eye,The Seein' Eye,250,"While equipped, seeks out additional treasures.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Damage:</span> 6</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 5</div>",['combat']
+paper_starlet_green,Green Paper Starlet,6,,[]
+paper_starlet_yellow,Gold Paper Starlet,3,,[]
+paperstartletdark,Dark Paper Starlet,10,,[]
+paper_starlet_pink,Pink Paper Starlet,7,,[]
+paper_starlet_blue,Blue Paper Starlet,5,,[]
+emerald_plasma_scythe,Emerald Plasma Scythe,250,"Through the power of scary, eerie plasma- this weapon cleaves the enemy in two! Eek!<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> ranged</div><div class=""modal-combat-stat-line""><span>Damage:</span> 20</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 43</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 25</div>",['combat']
+paper_starlet_purple,Purple Paper Starlet,8,,[]
+sky_tackle,Sky Tackle,900,"<div class=""modal-combat-stat-line""><span>Required Coordination:</span> 60</div>",['bait']
+freak_staff,Freak Staff,250,".<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> magic</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 20</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 25</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 2</div>",['combat']
+blue_brick,Blue Toy Brick,10000,"A blue toy brick, perfect for expressing your creativity with!",[]
+dogpotion,Dog Potion,250,"Heals a burst of HP, then a little more over time.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Nutrition:</span> 30</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 3</div><div class=""modal-combat-stat-line""><span>HP Heal:</span> 10</div>",['combat']
+snail,Snail,100,"Used to deliver mail for a multi-national corporation, but nowadays sticks to a simple life of gardening.",['bug']
+stickbug,Stickbug,500,,['bug']
+hercules_beetle,Hercules Beetle,3000,,['bug']
+flower_green,Green Doggyflower,100,,['crop']
+pyrite,Pyrite,2000,,['gem']
+giraffe_weevil,Giraffe Weevil,750,,['bug']
+smokyquartz,Smoky Quartz,9000,,['gem']
+agate,Agate,6000,,['gem']
+book_dentist,Dentist Book,100,,['book']
+steel_bone_sword,B.A.D.A.S.S. Sword,250,"Bone-Amplified Dog-Affecting Steel Sword.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> melee</div><div class=""modal-combat-stat-line""><span>Damage:</span> 15</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 5</div>",['combat']
+geode,Geode,3000,,['gem']
+wizard_book,Wizard Book,1000,A book that may reveal wizardry secrets at the Trading Post.,['book']
+book_angry,Angry Book,100,AAAAARRRRRGHHHHHH! AAARRHH!,['book']
+dog_dice,Dog Dice,25,"Give this to your dog to play with, and watch them transform before your very eyes!",[]
+sockfly,Sockfly,100,,['bug']
+bg_purple_bats,Purple Bats Background,1000,Add this to your dogpage to change the background!,['decoration']
+bg_rainbow_ghosts,Rainbow Ghosts Background,1000,Add this to your dogpage to change the background!,['decoration']
+apple_moth,Apple Moth,3400,,['bug']
+turquoise,Turquoise,8000,,['gem']
+bg_purple_spooky_paws,Purple Spooky Paws Background,1000,Add this to your dogpage to change the background!,['decoration']
+bg_pumpkins_ghosts,Pumpkins Ghosts Background,1000,Add this to your dogpage to change the background!,['decoration']
+bg_too_many_pumpkins_ghosts,Too Many Pumpkins Ghosts Background,1000,Add this to your dogpage to change the background!,['decoration']
+bg_ghastly_ghosts,Ghastly Ghosts Background,1000,Add this to your dogpage to change the background!,['decoration']
+bg_creepy_pasta,Creepy Pasta Background,1000,Add this to your dogpage to change the background!,['decoration']
+bg_eerie_ghosts,Eerie Ghosts Background,1000,Add this to your dogpage to change the background!,['decoration']
+bg_spooky_ghosts,Spooky Ghosts Background,1000,Add this to your dogpage to change the background!,['decoration']
+word_of_dog,The Word of DOG,777,Dog unto others as you would have them dog unto you. Marmaduke 6:31,['book']
+dog_braille,Dog Braille for Beginners,2000,Diligent dogs can study this to become guide dogs in the future.,['book']
+book_bandaged_book,Booboo Book,1000,That had to hurt.,['book']
+garnet,Garnet,11000,,['gem']
+sinister_shadow,Sinister Shadow,99,"Oh, how creepy and evil. A shadow spirit must have followed you out of the Lonely Tower!<br/>Can be turned in for Starlets at the Mothecary!",[]
+candy-striped_leafhopper,Candy-Striped Leafhopper,1100,,['bug']
+obsidian,Obsidian,7500,,['gem']
+petpet_bonnebly,Bonnebly,250,"They say ""Throw me a bone, man!"" and I guess this is what was tossed.",['petpet']
+primordialpeeper,Primordial Peeper,11111,The very first Peeper who Peeped the Primordial Peep. Giving this to your dog could have catastrophic consequences.,[]
+steak,Steak,500,,['food']
+strange_stock,Strange Stock,500,,['food']
+AirfishSpacewhale,Starwhale,1000,"Due to sprite size limitations, we can't show you that this fish is about the size of a schoolbus.","['food', 'fish']"
+sizzlingspear,Sizzling Spear,2500,"Has meat, onion, pepper, and soon- enemy!<br/>Skewers low-health enemies, killing them instantly.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> melee</div><div class=""modal-combat-stat-line""><span>Damage:</span> 10</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 35</div><div class=""modal-combat-stat-line""><span>Required Nutrition:</span> 90</div>","['food', 'combat']"
+seastar,Sea Star,90,,"['food', 'fish']"
+sea-angel,Sea Angel,2500,,"['food', 'fish']"
+AirfishBoeing,Plane-Mimicking Fish,300,What is the deal with Airline Flakes?,"['food', 'fish']"
+oak_syrup,Oak Syrup,4000,Sweet and delicious. Put it on a Paw Pancake!,"['food', 'crop']"
+nasty_sweet,Nasty Sweet,100,She's sweet but nasty.,['food']
+mushroom,Mushroom,75,"Grows in the dark. So, be careful harvesting these, don't get lost in a cave looking for it...",['food']
+lungfish,Lungfish,700,,"['food', 'fish']"
+hotsauce,Hot Sauce,1,"Made from chilies and vinegar, for ruff-tuff dogs only.",['food']
+golden_apple,Golden Apple,5000,"Heals a burst of HP, then a little more over time.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 55</div><div class=""modal-combat-stat-line""><span>Required Nutrition:</span> 100</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 3</div><div class=""modal-combat-stat-line""><span>HP Heal:</span> 30</div>","['food', 'combat', 'crop']"
+gothfish,Gothfish,1666,"""Ugh... whatever...""","['food', 'fish']"
+fossilfish,Fossil Fish,999,A living fossil!,"['food', 'fish']"
+AirfishFlyfish,Flying Fish,1000,Nuff' said.,"['food', 'fish']"
+doggummy,Doggummy,100,,['food']
+crimsoncrawler,Crimson Crawler,1200,,"['food', 'fish']"
+cowboycactus,Cowboy Cactus,333,They say there can only be one Cowboy Cactus per town. But I think this town is big enough for a few.,"['food', 'crop']"
+collieflower,Collieflower,400,A healthy and delicious Collieflower. Don't worry; it's vegetarian!,"['food', 'crop']"
+combjelly,Comb Jelly,1190,,"['food', 'fish']"
+coldfish,Coldfish,250,Brrrr!,"['food', 'fish']"
+batfish,Batfish,880,,"['food', 'fish']"
+dragonfly,Dragonfly,200,"The dragonfly: A cousin to the superfly, as well as the much rarer Donkeyfly.",['bug']
+acorn_weevil,Acorn Weevil,800,,['bug']
+mussel,Mussel,50,,"['food', 'fish']"
+lobster,Lobster,500,,"['food', 'fish']"
+rattleray,Rattleray,1500,,"['food', 'fish']"
+starrycactus,Starry Cactus,2222,,"['food', 'crop']"
+flowerycactus,Flowery Cactus,222,How beautful! Be careful not to get poked.,"['food', 'crop']"
+apl,Apl,500,,"['food', 'crop']"
+lucky_token,Lucky Coin,888,Lucky you!,[]
+watermelon,Watermelon,150,"They say if you swallow a seed, you'll grow a melon in your tummy. But the real melons were the seeds we found along the way.","['food', 'crop']"
+sweet_peas,Sweet Peas,333,"A sweet pea pod can be a sweet treat, unless you leave it out too long. It loses it's color very quickly!","['food', 'crop']"
+magic_candy_corn,Magical Candy Corn,1,You've never eaten a candy corn this magical before.,[]
+polished_frisbee,Polished Frisbee,250,"The legendary weapon, restored to its former glory! Deflects incoming enemy blows for 3 turns when used. Wachow!<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 1</div>",['combat']
+rice,Rice,100,,"['food', 'crop']"
+pupperonipizza,Pupperoni Pizza,450,Mamma Mia!,['food']
+pomnapple,Pomnapple,500,"An expensive delicacy enjoyed by fancy dogs. More commonly used as a table decoration than eaten, though.","['food', 'crop']"
+cackolantern,Cact-o-lantern,222,,"['food', 'crop']"
+salmon,Salmon,600,,"['food', 'fish']"
+barracuda,Barracuda,200,"Ooh, Barracuda!","['food', 'fish']"
+crayfish,Crayfish,150,,"['food', 'fish']"
+rainbow_trout,Rainbow Trout,500,,"['food', 'fish']"
+guppy,Guppy,103,A guppy for a puppy.,"['food', 'fish']"
+cactus_juice,Cactus Juice,2000,Juice from a freshly squeezed cactus. Whoever squeezed the cactus must have been very brave.,"['food', 'crop']"
+rhino_beetle,Rhino Beetle,2000,,['bug']
+bg_sunny_ghosts,Sunny Ghosts Background,1000,Add this to your dogpage to change the background!,['decoration']
+secretegg_blue,Blue Secretegg,12,Something about this egg is a secret.,[]
+secretegg_red,Red Secretegg,10,Something about this egg is a secret.,[]
+secretegg_green,Green Secretegg,10,Something about this egg is a secret.,[]
+io_moth_idle,Io Moth,2500,,['bug']
+apple,Apple,20,,"['food', 'crop']"
+oak_wood,Wood,70,,[]
+rockos_ship,Rocko's Ship,250,"Be a Rocko Man. Has a chance to launch you all the way to the boss room in the Lonely Tower.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> ranged</div><div class=""modal-combat-stat-line""><span>Damage:</span> 3</div>",['combat']
+frenchfried,Larged Fries,1000,"Larged fries, jumbo mode.",['food']
+painbow,Painbow,25000,"Taste the rainbow!!<br/>Cures you of all status effects when swung, and makes you healthier for each effect removed this way! Woosh!<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> melee</div><div class=""modal-combat-stat-line""><span>Damage:</span> 120</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 120</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 15</div>",['combat']
+capelin,Capelin,120,,"['food', 'fish']"
+bumblebee,Bumblebee,200,"Sweet little bumble bee, what do you want from me??",['bug']
+homework,Homework,111,,['food']
+toast,Slice of Toast,150,All toasters toast toast.,['food']
+rosy_maple_moth,Rosy Maple Moth,1100,,['bug']
+gummy-shark,Gummy Shark,700,,"['food', 'fish']"
+mirror,Accursed Mirror,1500,"Improves Dodging, but lowers your maximum HP.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 35</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 10</div>",['combat']
+bg_candy_corn,Candy Corn Background,1000,Add this to your dogpage to change the background!,['decoration']
+gothdog,Promotional Gothdog,300,PLZ C0ME TO H0T D0G T0P1C xP (>'')> (^'')^ <(''<),['food']
+barkkoli,Barkkoli,350,A very nutritous vegetable. Historically harvested by the Dogs of Ancient.,"['food', 'crop']"
+pawberry,Pawberry,222,Tastes sweeter than a strawberry!,"['food', 'crop']"
+AirfishCloud,Cloudfish,1000,That fish looks like a cloud!,"['food', 'fish']"
+AirfishSteampunk2,Steamfish,1000,This fish seems to be mostly made out of crafting foam and PVC pipe.,"['food', 'fish']"
+cranberries,Cranberries,100,,"['food', 'crop']"
+ultra_dog_poition,Ultra Dog Potion,1000,"Heals a burst of HP, then a little more over time.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 35</div><div class=""modal-combat-stat-line""><span>Required Nutrition:</span> 145</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 5</div><div class=""modal-combat-stat-line""><span>HP Heal:</span> 30</div>",['combat']
+music_lonely_no_more,Busted Vintage Disc,1000,"Legally speaking, you can't listen to this song anymore. Perhaps it'll fetch some cash at the new Disc Exchange!",['decoration']
+balloon_hook,Balloon Hook,150,"A rather light and airy fishing bait.<br/><div style=""margin-top:10px""/><div class=""modal-combat-stat-line""><span>Required Coordination:</span> 20</div>",['bait']
+cyberdog_cybershuriken,CyberDog CyberShuriken,100,"From out of space??<br/>This futuristic weapon does more damage the lower your maximum HP is. Risky! Has a chance to fire again.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> ranged</div><div class=""modal-combat-stat-line""><span>Damage:</span> 18</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 43</div>",['combat']
+petpet_squog,Squog,1000,This animal must have got mashed-up with a squash? What a marvel!,['petpet']
+doggplant,Doggplant,1000,It's a plump Doggplant.,"['food', 'crop']"
+boneanna,Boneanna,300,,"['food', 'crop']"
+AirfishBalloon,Red Balloonfish,1000,Loves carrots.,"['food', 'fish']"
+bg_grey_pawprints,Grey Pawprints Background,1000,Add this to your dogpage to change the background!,['decoration']
+desertfish,Eye of Horus Fish,1999,A fish of ancient mystery and intrigue.,"['food', 'fish']"
+amethyst,Amethyst,7900,,['gem']
+amber,Amber,6000,,['gem']
+corn,Corn,25,"Not popped yet, but hopefully will be soon.","['food', 'crop']"
+tomato,Tomato,50,Boooooooooo!,['food']
+fried_eggplant,Fried Eggplant,330,,['food']
+turnip,Turnip,125,Nobody says their favorite food is turnip. You might as well throw it away.,['food']
+doggy_treat,Doggy Treat,100,,['food']
+rosequartz,Rose Quartz,15000,,['gem']
+fireant,Fire Ant,400,A deadly combination of ants-in-the-pants and pants-on-fire. There's no chance that a pants-wearer could survive this.,['bug']
+gleepfish,Gleepfish,450,,"['food', 'fish']"
+fossil-bivalve,Bivalve Fossil,30000,,['gem']
+onion,Onion,100,Layers!,['food']
+AirfishCloudrain,Thundering Cloudfish,1000,Krakoom! Here he is...,"['food', 'fish']"
+weapon_baconbattleaxe,Bacon Battleaxe,2500,"Begone Bloodthirsty Beast! Beware! Bow Before... Bacon Battleaxe!<br/>Heals you when swung. Healing is improved based on how many different fish or meats your dog has eaten.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> melee</div><div class=""modal-combat-stat-line""><span>Damage:</span> 30</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 35</div><div class=""modal-combat-stat-line""><span>Required Nutrition:</span> 100</div><div class=""modal-combat-stat-line""><span>HP Heal:</span> 15</div>","['food', 'combat']"
+lizard_fossil,Lizard Fossil,35000,,['gem']
+flower_purple,Purple Doggyflower,100,,['crop']
+flower_red,Red Doggyflower,100,,['crop']
+AirfishSkyfish,Skyfish,1000,"Long thought to be a mythical cryptid, the Skyfish has finally shown itself, how lucky you are!","['food', 'fish']"
+bone,Bone,30,Give a dog this bone.,['food']
+deepsea_fanglyfish,Deepsea Fangly Fish,1000,,"['food', 'fish']"
+flower_blue,Blue Doggyflower,100,,['crop']
+bao_wow,Bao Wow,700,,['food']
+rod_temporal_trapper,Temporal Trapper,1,"A fancy rod that can change the time of day. Day is night and night is day? Oh my!<br/><div style=""margin-top:10px""/><div class=""modal-combat-stat-line""><span>Required Coordination:</span> 75</div>",[]
+rod_stick,Usual Rod,1,"When you're looking for something more typical. Greatly decreases the chance of catching a new fish.<br/><div style=""margin-top:10px""/>",[]
+odd_oil,Odd Oil,200,,[]
+glue,Glue,20,Edible...!,['food']
+book_necro,Necro Book,100,Guuuuhhhh....,['book']
+flour,Flour,100,Flour made from freshly ground up acorns.,[]
+one_dogbloon,One Dogbloon,5500,Inflation makes this worth a lot more than what it was worth back when it was minted.,[]
+sea_doubloon,Sea Doubloon,5000,,[]
+cage_deepsea_explorer_pod,Deepsea Explorer Pod,1,"A strange contraption that crawls along the seafloor looking for deepsea fish. Watch out, it doesn't like to stick around very long.<br/><div style=""margin-top:10px""/><div class=""modal-combat-stat-line""><span>Required Coordination:</span> 50</div>",[]
+candycorncandy,Candy Corn,1,A staple of pumpkin week!,[]
+slimedoghead,Dog Jelly,900,"Jelly in the shape of a dog, not jelly made from dog. Important distinction.",[]
+summer_box,Summer Box,1,A summer box filled with summer fun.,[]
+blue_pawpsicle,Blue Pawpsicle,100,,['food']
+pawberry_pawpsicle,Pawberry Pawpsicle,100,,['food']
+dog_pop,Dog Pop,100,,['food']
+boneanna_pawpsicle,Boneanna Pawpsicle,100,,['food']
+chocolatebarfish,Full-Size Chocolate Bar-racuda,3300,Wow! Lucky you!,"['food', 'fish']"
+waxdolphin,Wax Bottlenose Dolphin,800,Filled with delicious blue raspberry goo.,"['food', 'fish']"
+candycornfish,Candycorn Fish,100,Swims in schools numbering in the thousands.,"['food', 'fish']"
+chilicrisp,Bow-Wow Gan Ma,1,"A delicious blend of chilies, beans, and other ingredients, deep-fried in oil.",['food']
+trap_woods,Simple Trap,1,"Make the great outdoors enter the great indoors.<br/><div style=""margin-top:10px""/><div class=""modal-combat-stat-line""><span>Required Coordination:</span> 50</div>",[]
+token_tools,Weapons Token,1,Feed this token to Gachapon in Dogtown if you're feeling brave.,[]
+swede,Swede,100,"Red and Swedish, gets stuck between your teeth!",['food']
+beaver_fish,Beaver Fish,450,,['fish']
+moose_fish,Moose Fish,1700,,['fish']
+wolf_fish,Wolf Fish,900,,['fish']
+leafy_sheepdog,Leafy Sheepdog,1600,,"['food', 'fish']"
+polar_bear_fish,Polar Bear Fish,3600,,['fish']
+halloween_staff,Tricks or Treats Staff,1,"Causes all sorts of Pumpkin-themed rumpus in the Lonely Tower.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> magic</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 1</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 1</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 3</div>",['combat']
+cage_pumpkin,Pumpkin Cage,1,"<div class=""modal-combat-stat-line""><span>Required Coordination:</span> 10</div>",[]
+giant_kernel,Giant Kernel,6000,,"['food', 'crop']"
+petpetdevourerofcrumbs,Devourer of Crumbs,4000,GGRRRRRAAAWWWWRRRR *gnashes teeth*,['petpet']
+opal,Opal,15000,,['gem']
+lemon_nade,Lemon 'Nade,2500,Could blow up any minute -- Woah!,['crop']
+panda_fish,Panda Fish,8888,,['fish']
+tiger_fish,Tiger Fish,3800,,['fish']
+cactus_pill,Cactus Pill,400,Warning: Spiky! Take with plenty of water.,[]
+fossil-gastropod,Gastropod Fossil,40000,,['gem']
+fox_fish,Fox Fish,600,,['fish']
+rod_ancient_angler,Time-Displaced Rod,1,"A glowing rod that has the uncanny ability to catch fish from the past... and perhaps even the future! Oh, and don't forget about the present.<br/><div style=""margin-top:10px""/><div class=""modal-combat-stat-line""><span>Required Coordination:</span> 15</div>",[]
+power_pawberry,Power Pawberry,300,This pawberry packs an unusually powerful punch.,"['food', 'crop']"
+sapphire_crystal_skull,Sapphire Crystal Skull,66600,You feel a spooky shiver run up your spine as you look at this thing...<br/>You have a feeling this might come in handy for something special.,[]
+ruby_crystal_skull,Ruby Crystal Skull,66600,You feel an eerie energy emanating off of this thing...<br/>You have a feeling this might come in handy for something special.,[]
+emerald_crystal_skull,Emerald Crystal Skull,66600,You do a perfect backflip out of fear at the sight of this thing...<br/>You have a feeling this might come in handy for something special.,[]
+taco,Taco,50,You can't go wrong with a taco. Careful: spicy!,['food']
+secretegg_gold,Gold Secretegg,10,Something about this egg is a secret.,[]
+tennistransform,Enchanted Tennis Ball,10000,"When you say: ""Go Fetch!"" this is it. This is THE fetch.",[]
+moonfish,Moonfish,4444,,"['food', 'fish']"
+musscle,Musscle,100,,"['food', 'fish']"
+rod_sweetiecake_lure,Sweetiecake Lure,1,"<div class=""modal-combat-stat-line""><span>Required Coordination:</span> 50</div>",['food']
+man_atee,Man-atee,220,,['fish']
+emerald_idol,Emerald-Encrusted Idol,250,"With this equipped, you always hit first...<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 6</div>",['combat']
+pumpkinfish,Pumpkin Fish,3000,'Nuff Said.,"['food', 'fish']"
+doggyicesculpture,Doggy Ice Sculpture,50000,A shining beacon of the creative possibilities of very cold water.,[]
+pawlive,Pawlive,100,,"['food', 'crop']"
+lemon,Lemon,100,"Sour and yellow, let's keep it mellow!","['food', 'crop']"
+lemon_dor,Lemondor,4000,"Can be squeezed for lemonade - don't worry, it IS vegan!","['food', 'crop']"
+music_spring,Spring Song,1000,Add this to your dogpage to play background music!,['decoration']
+gummy_worm,Gummy Worm,500,,"['food', 'bug']"
+peeper_plushie,Peeper Plushie,600,Peeper Plushie: Preferred Pillow.,[]
+music_rodinstheme,Rodin's Theme,1000,Song that might play when you fight Rodin.,['decoration']
+music_molerat_boogie,Molerat Boogie,1000,Add this to your dogpage to play background music!,['decoration']
+sourhook,Sour-Powdered Hook,1,"It glitters in the light, and tastes like bubblegum!<br/><div style=""margin-top:10px""/><div class=""modal-combat-stat-line""><span>Required Coordination:</span> 60</div>","['food', 'bait']"
+bombastic_bait,Bombastic Bait,2000,"KABOOOM!!!!!<br/>Scares all the fish away for the entire day! Use with caution!<br/><div style=""margin-top:10px""/><div class=""modal-combat-stat-line""><span>Required Coordination:</span> 100</div>",['bait']
+smallfry_stew,Smallfry Stew,400,,['food']
+rainbow_pawberry,Rainbow Pawberry,7500,Five flavors at once! They say a Pawberry bush produces these when they fruit under a rainbow.,"['food', 'crop']"
+sunfish,Sunfish,4444,,"['food', 'fish']"
+honeycomb,Honeycomb,100,From the heart on top of the hive!,['food']
+prickly_pear,Prickly Pear,2000,"Sometimes, a cactus will produce this rare Prickly Pear. Savor it, it could be the very last one!","['food', 'crop']"
+brieeb,Brieeb,50,"Hey, I love this guy!",['food']
+big_rice,Big Rice,500,"Don't waste your time eating 10,000 tiny rices. Simply eat one Big Rice and be done in seconds!","['food', 'crop']"
+alchemist_handbook,The Alchemist's Handbook,5000,"A handy guidebook to all things alchemy, from Alkahest to Zeolite.",['book']
+gift_wrap,Gift Wrap,5,Wrap up any item and send it to a friend!,[]
+icecreamshark,Ice Cream Sharkwich,777,,"['food', 'fish']"
+arcticcod,Arctic Cod,180,,"['food', 'fish']"
+licoriceeel,Licorice Eel,50,"A delicacy in some places, or so I hear.","['food', 'fish']"
+candy_basketball_fish,Candy Basketball Fish,45,,"['food', 'fish']"
+milk,Milk,50,,['food']
+gummygrouper,Gummy Grouper,440,Not actually frowning. Just looks like that.,"['food', 'fish']"
+hot_choccoli,Hot Choccoli,2500,"An unusual variant of the Barkkoli, be careful, it's still hot!","['food', 'crop']"
+butter,Stick of Butter,10,Has a suspiciously dog-like odor lingering around it.,['food']
+sizzling_shad,Sizzling Shad,1200,,"['food', 'fish']"
+bay_gull,Bay Gull,15,,"['food', 'fish']"
+sunsetfish,Sunsetfish,3333,,"['food', 'fish']"
+cage_basic,Cage,1,,[]
+potato,Potato,80,,['food']
+blueberries,Blueberries,20,Bloob!,['food']
+water_rhino,Water Rhino,3200,,"['food', 'fish']"
+funnyduck,Funny Duck,333,I can't stop laughing!!! This duck is so funny???,['fish']
+sour_peas,Sour Peas,6000,"They say a Sweet Pea plant produces this rare variant of Sour Peas if the plant is in a bad mood. So, stay positive!","['food', 'crop']"
+fish,Minnow,75,,"['food', 'fish']"
+ruby_ring,Ruby Ring,250,,[]
+white_pomnapple,White Pomnapple,3333,Oh! How rare. A genetic mutation caused this Pomnapple to be even rarer than usual.,"['food', 'crop']"
+hourglassfish,Hourglass Fish,300,,"['food', 'fish']"
+cactus_pufferfish,Cactus Pufferfish,500,,"['food', 'fish']"
+meatbol,MEÅTBÖL,100,,['food']
+fiveeggs,Five Hardboiled Eggs,100,Five Of Them.,['food']
+camelfish,Camel Fish,600,,"['food', 'fish']"
+pouch_of_prawns,Pouch of Prawns,200,"<div class=""modal-combat-stat-line""><span>Required Coordination:</span> 25</div>",['bait']
+freshwater_eel,Freshwater Eel,300,,"['food', 'fish']"
+token_reading,Reading Token,1,Feed this token to Gachapon in Dogtown if you're feeling studious.,[]
+red_balloon,Red Balloon,50,,[]
+chickenleg,Chicken Leg,50,"They say this can be used as a drumstick, but I don't know how to play the drums.",['food']
+coconut,Coconut,50,,['food']
+cheese,Cheese,200,A photographers delicacy!,['food']
+broken_petpet_toy,Broken Dogpet Toy,2000,If only this worked... then you could be playing some sort of virtual pet game... sigh...,[]
+soda,Soda,800,Drink too much and you'll have a tummy ache all day. And don't forget about the cavities. Yeesh!,['food']
+blue_balloon_loot,Blue Balloon,50,,[]
+cheesepuffs,Cheese Puffs,50,*munch munch munch munch*,['food']
+oldboot,Old Boot,500,A smelly old boot. You don't dare to put it on.,[]
+single_marble,A Single Marble,1000,A wonderful little glass ball.,[]
+acorn,Acorn,30,"<div class=""modal-combat-title""><span>Grows into: Oak Tree</span></div><div class=""modal-combat-stat-line""><span>Grow time:</span> 1 day</div>","['food', 'crop', 'seed']"
+sample_spoon,Sample Spoon,50,A cute little spoon dropped by Pup Cup.,[]
+bolt,Lightning-Infused Jaw Bolt,750,"Flinching an enemy now shocks them, making them take damage! Also lowers your max HP slightly.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 35</div>",['combat']
+moldboot,Mold Boot,500,"Fuzzy boots!<br/>Increases your dodge chance in battle, if all your weapons are ranged-type!<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 6</div>","['food', 'combat']"
+smooshed_icecream,Smooshed Ice Cream,25,An ice cream cone that fell off of Freezy Pup. You couldn't catch it in time...,['food']
+threese,Threese,3333,One cheese short of a quattro formaggi.,['food']
+sandstone_block,Sandstone Block,1,,[]
+mini_temple,Miniature Temple of Dog,333,"Wow, this is much smaller than the real Temple of Dog. You could use this as a piggy-bank!",[]
+sapphire_idol,Sapphire-Encrusted Idol,400,"This magical idol makes fountain water even more refreshing, causing fountains to also refresh your items on cooldown!<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 6</div>",['combat']
+music_clownmodius_diamondone,Diamondone Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+music_clownmodius_worms,Worms Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+hotcocoa,Hot Cocoa,250,"So cozy, it warms your paws.",['food']
+arrow_feather,Arrow Feather,40,A frightful feather of steel dropped by Booby Trap.,[]
+steel_jaw,Vicious Steel Jaw,60,A scary and dangerous metal jaws from Booby Trap.,[]
+porcelain_gnome_head,Porcelain Gnome Head,1750,Where's the porcelain gnome rest?,[]
+bookmark,Bookmark,250,A weird bookmark dropped by Deadly Dogma.,[]
+peanutbutter,Peanut Butter,50,A dog can't resist a jar of peanut butter.,['food']
+wormbucket,Bucket of Worms,25,,['bait']
+flyfishing_skyticket,Airship Ticket,5000,"This shimmering ticket seems to grant a lifetime membership to the ""Junior Aviators Club""... wonder what that could be!",['book']
+popcorn,Popcorn,25,*munch munch*,['food']
+soysauce,Soy Sauce,1,"The base of so many other sauces, an essential ingredient in the kitchen!",['food']
+donut,Donut,222,This is the last donut of the night.,['food']
+enchanted_chain,Enchanted Chain,800,A shimmering chain made from fairest gold.,[]
+d20_dice,D20,150,The D is for Dog!,[]
+peepersbeeper,Peeper's Beeper,2500,"Gives a chance to call a Peeper after every fight.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> trinket</div><div class=""modal-combat-stat-line""><span>+Max HP:</span> 5</div>",['combat']
+weapon_cowtool,Cow Tool,250,"Cow Tool.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> melee</div><div class=""modal-combat-stat-line""><span>Damage:</span> 6</div>",['combat']
+rock,Rock,5,You can talk the talk... but can you rock the rock?,[]
+bg_grass,Grass Background,1000,Add this to your dogpage to change the background!,['decoration']
+token_clothes,Clothes Token,1,Feed this token to Gachapon in Dogtown if you're feeling fashionable.,[]
+bellshard,Bell Shard,300,A small shard of the Dingbat bell!,[]
+rainbow_doggy_flower,Rainbow Doggy Flower,25000,"Doggy flower, doggy flower, what do you see?<br/>Inflicts a whole boatload of status effects.<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> usable</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 1</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 5</div><div class=""modal-combat-stat-line""><span>HP Heal:</span> 30</div>",['combat']
+piedish,Empty Pie Dish,300,"Oh boy, what flavor? No flavor.",[]
+eye_of_the_pieder,Eye of the Pieder,1000,"It poisons in one bite...<br/><div style=""margin-top:10px""/><div class=""modal-combat-title"" style=""""><strong>Combat Stats</strong></div><div class=""modal-combat-stat-line""><span>Type:</span> magic</div><div class=""modal-combat-stat-line""><span>Damage:</span> 14</div><div class=""modal-combat-stat-line""><span>Required Bravery:</span> 22</div><div class=""modal-combat-stat-line""><span>Required Creativity:</span> 12</div><div class=""modal-combat-stat-line""><span>Cooldown Time:</span> 3</div>",['combat']
+tapiocaeye,Tapioca Eyeball,250,Is your boba tea really worth it?,['food']
+cube_watermelon,Cube Watermelon,12000,Something about this Cube Watermelon gives you the heebie-jeebies.,"['food', 'crop']"
+music_clownmodius_king,King Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+music_clownmodius_yummy,Yummy Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+music_dont_speak,Busted Vintage Disc,1000,"Legally speaking, you can't listen to this song anymore. Perhaps it'll fetch some cash at the new Disc Exchange!",['decoration']
+music_bailamos,Busted Vintage Disc,1000,"Legally speaking, you can't listen to this song anymore. Perhaps it'll fetch some cash at the new Disc Exchange!",['decoration']
+music_clownmodius_goop,Goop Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+music_clownmodius_comicalamountofkicks,Kicks Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+music_openyourheart,Busted Vintage Disc,1000,"Legally speaking, you can't listen to this song anymore. Perhaps it'll fetch some cash at the new Disc Exchange!",['decoration']
+music_clownmodius_meat,Meat Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+music_clownmodius_friendlier,Friendlier Song,1000,"Add this to your dogpage to play background music!<br/><em>By: <a style=""font-size: 28px"" target=""_blank"" href=""https://clownmodius.bandcamp.com/"">clownmodius</a></em>",['decoration']
+barkkoliseeds,Barkkoli Seeds,400,"<div class=""modal-combat-title""><span>Grows into: Barkkoli</span></div><div class=""modal-combat-stat-line""><span>Grow time:</span> 6 hours</div>",['seed']
+boneannaseeds,Boneanna Seeds,100,"<div class=""modal-combat-title""><span>Grows into: Bone Vine</span></div><div class=""modal-combat-stat-line""><span>Grow time:</span> 1 day</div>",['seed']
