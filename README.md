@@ -22,3 +22,6 @@ here are the instructions:
 *KEYBOARD SHORTCUT
 windows: ctrl+shift+i
 mac:command+option+i
+
+
+if something doesnt work let me know and ill make this a bit more communicative about errors :V
