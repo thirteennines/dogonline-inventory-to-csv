@@ -8,6 +8,7 @@ this only works if you are using a computer.
 
 here are the instructions:
 
+YOU NEED PYTHON TO USE THIS I FORGOT AHHHHHHHHHHHHHHHHH
 1. navigate to the green Code button on the Github webpage. Click 'Download ZIP' and extract the folder. 
 2. navigate to https://dogonline.net/doghouse
 3. right click the page and select 'inspect'*
